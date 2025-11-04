@@ -1,0 +1,50 @@
+{
+    "data_coleta": "2025-11-04 17:23:34",
+    "noticias": [
+        {
+            "posicao": 1,
+            "titulo": "Governo derrota oposição por 1 voto e elege presidente de CPI das facções",
+            "link": "https://g1.globo.com/politica/noticia/2025/11/04/fabiano-contarato-pt-e-eleito-presidente-da-cpi-do-crime-organizado-vieira-sera-o-relator.ghtml"
+        },
+        {
+            "posicao": 2,
+            "titulo": "Câmara aprova projeto que aumenta salário de servidores do Judiciário",
+            "link": "https://g1.globo.com/politica/noticia/2025/11/04/camara-aprova-projeto-que-aumenta-salarios-de-servidores-publico-do-poder-judiciario.ghtml"
+        },
+        {
+            "posicao": 3,
+            "titulo": "Pela 1ª vez, IBGE divulga sobrenomes mais populares no Brasil",
+            "link": "https://g1.globo.com/economia/censo/noticia/2025/11/04/ibge-divulga-sobrenomes-mais-populares.ghtml"
+        },
+        {
+            "posicao": 4,
+            "titulo": "Brasil tem 4,3 mil nomes usados por apenas 20 pessoas, segundo o IBGE",
+            "link": "https://g1.globo.com/economia/censo/noticia/2025/11/04/urlibge-nomes-ate-20-pessoas.ghtml"
+        },
+        {
+            "posicao": 5,
+            "titulo": "Haddad cita Bill Gates e defende energia limpa no Brasil",
+            "link": "https://g1.globo.com/economia/noticia/2025/11/04/haddad-diz-que-brasil-entra-em-2026-tranquilo-com-melhor-resultado-fiscal-em-quatro-anos.ghtml"
+        },
+        {
+            "posicao": 6,
+            "titulo": "Usadas por facções, 'contas-bolsão' entram na mira do BC; entenda",
+            "link": "https://g1.globo.com/economia/noticia/2025/11/04/entenda-as-novas-regras-do-bc.ghtml"
+        },
+        {
+            "posicao": 7,
+            "titulo": "Corpo atribuído à 'Japinha do CV' era de homem da Bahia, diz polícia",
+            "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2025/11/04/policia-civil-diz-que-nenhuma-mulher-esta-entre-mortos-na-megaoperacao-corpo-atribuido-a-japinha-era-de-um-homem-da-bahia.ghtml"
+        },
+        {
+            "posicao": 8,
+            "titulo": "Casal chefe do Comando Vermelho na Bahia é preso no Ceará",
+            "link": "https://g1.globo.com/ba/bahia/noticia/2025/11/04/baianos-preso-em-operacao-contra-comando-vermelho.ghtml"
+        },
+        {
+            "posicao": 9,
+            "titulo": "É #FAKE vídeo de traficante 'arrependido' antes de confronto",
+            "link": "https://g1.globo.com/fato-ou-fake/noticia/2025/11/04/e-fake-video-de-traficante-arrependido-antes-de-confronto-com-o-bope-no-rio-cena-foi-criada-com-inteligencia-artificial.ghtml"
+        }
+    ]
+}
