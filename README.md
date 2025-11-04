@@ -7,4 +7,4 @@ Este projeto coleta as principais manchetes dos portais G1 e UOL e organiza um r
 - Coleta de manchetes do G1
 - Coleta dos links das manchetes
 - Geração de ranking por posição de aparição
-- Envio do titulo e link das manchetes coletadas
+- Envio do titulo, link das manchetes coletadas e o score.
